@@ -22,7 +22,7 @@
         <a class="header-link" href="index.html">
           Memo Docs
         </a>
-         (61% documented)
+         (63% documented)
       </p>
     
       <p class="header-col--secondary">
@@ -176,6 +176,12 @@
             <a class="nav-group-name-link" href="Other Classes.html">Other Classes</a>
             <ul class="nav-group-tasks">
               <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Classes/PNLoginInputValidationInteractor.html">PNLoginInputValidationInteractor</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Classes/PNLoginInputValidationInteractor.html#/s:VC4Memo32PNLoginInputValidationInteractor14EmailValidator">– EmailValidator</a>
+              </li>
+              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Classes/PNLoginUserInteractor.html">PNLoginUserInteractor</a>
               </li>
               <li class="nav-group-task">
@@ -183,6 +189,14 @@
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Classes/PNNoNetworkPresenter.html">PNNoNetworkPresenter</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="Other Global Variables.html">Other Global Variables</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Other Global Variables.html#/s:v4Memo33PNLoginInputValidationErrorDomainSS">PNLoginInputValidationErrorDomain</a>
               </li>
             </ul>
           </li>
@@ -210,7 +224,16 @@
                 <a class="nav-group-task-link" href="Other Protocols.html#/s:P4Memo23PNCurrentNotesContainer">PNCurrentNotesContainer</a>
               </li>
               <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Other Protocols.html#/s:P4Memo37PNLoginInputValidationVIPERInteractor">PNLoginInputValidationVIPERInteractor</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Other Protocols.html#/s:P4Memo36PNLoginInputValidationVIPERPresenter">PNLoginInputValidationVIPERPresenter</a>
+              </li>
+              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Other Protocols.html#/s:P4Memo25PNLoginUserVIPERPresenter">PNLoginUserVIPERPresenter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Other Protocols.html#/s:P4Memo16PNLoginVIPERView">PNLoginVIPERView</a>
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Other Protocols.html#/s:P4Memo28PNLoginViewVIPEREventHandler">PNLoginViewVIPEREventHandler</a>
@@ -240,6 +263,12 @@
             <ul class="nav-group-tasks">
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Other Structs.html#/s:V4Memo11PNConstants">PNConstants</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Structs/PNLoginInputValidationPresenter.html">PNLoginInputValidationPresenter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Structs/PNLoginUserPresenter.html">PNLoginUserPresenter</a>
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Structs/PNMoveNoteInteractor.html">PNMoveNoteInteractor</a>
@@ -390,6 +419,37 @@
                 <li class="item">
                   <div>
                     <code>
+                    <a name="/s:P4Memo16PNLoginVIPERView"></a>
+                    <a name="//apple_ref/swift/Protocol/PNLoginVIPERView" class="dashAnchor"></a>
+                    <a class="token" href="#/s:P4Memo16PNLoginVIPERView">PNLoginVIPERView</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The <code>PNLoginVIPERView</code> protocol is a VIEW VIPER protocol that allows modification in the view&rsquo;s UI.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight"><code><span class="kd">public</span> <span class="kd">protocol</span> <span class="kt">PNLoginVIPERView</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
                     <a name="/s:P4Memo28PNLoginViewVIPEREventHandler"></a>
                     <a name="//apple_ref/swift/Protocol/PNLoginViewVIPEREventHandler" class="dashAnchor"></a>
                     <a class="token" href="#/s:P4Memo28PNLoginViewVIPEREventHandler">PNLoginViewVIPEREventHandler</a>
@@ -400,14 +460,47 @@
                     <section class="section">
                       <div class="pointer"></div>
                       <div class="abstract">
-                        <p>This class is a delegate of the actions performed on <code><a href="Classes/PNLoginView.html">PNLoginView</a></code>.</p>
+                        <p>The <code>PNLoginViewVIPEREventHandler</code> protocol subclasses the VIPEREventHandler. </p>
+
+<p>An object conforming to this protocol handles the event from the view.</p>
 
                       </div>
                       <div class="declaration">
                         <h4>Declaration</h4>
                         <div class="language">
                           <p class="aside-title">Swift</p>
-                          <pre class="highlight"><code><span class="kd">protocol</span> <span class="kt">PNLoginViewVIPEREventHandler</span><span class="p">:</span> <span class="kd">class</span></code></pre>
+                          <pre class="highlight"><code><span class="kd">protocol</span> <span class="kt">PNLoginViewVIPEREventHandler</span><span class="p">:</span> <span class="kt">VIPEREventHandler</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:P4Memo36PNLoginInputValidationVIPERPresenter"></a>
+                    <a name="//apple_ref/swift/Protocol/PNLoginInputValidationVIPERPresenter" class="dashAnchor"></a>
+                    <a class="token" href="#/s:P4Memo36PNLoginInputValidationVIPERPresenter">PNLoginInputValidationVIPERPresenter</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The <code>PNLoginInputValidationVIPERPresenter</code> representing the VIPER PRESENTER for  <code><a href="Classes/PNLoginInputValidationInteractor.html">PNLoginInputValidationInteractor</a></code> VIPER INTERACTOR.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight"><code><span class="kd">protocol</span> <span class="kt">PNLoginInputValidationVIPERPresenter</span></code></pre>
 
                         </div>
                       </div>
@@ -431,7 +524,7 @@
                     <section class="section">
                       <div class="pointer"></div>
                       <div class="abstract">
-                        <p>The<code>PNInvalidLoginErrorObserver</code> struct observes the errors returned by login operations.</p>
+                        <p>The <code>PNLoginUserVIPERPresenter</code> representing the VIPER PRESENTER for the <code><a href="Classes/PNLoginUserInteractor.html">PNLoginUserInteractor</a></code> VIPER INTERACTOR.</p>
 
                       </div>
                       <div class="declaration">
@@ -595,6 +688,37 @@
                         <div class="language">
                           <p class="aside-title">Swift</p>
                           <pre class="highlight"><code><span class="kd">protocol</span> <span class="kt">PNRegistrationVIPEREventHandler</span></code></pre>
+
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="task-group">
+              <ul class="item-container">
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:P4Memo37PNLoginInputValidationVIPERInteractor"></a>
+                    <a name="//apple_ref/swift/Protocol/PNLoginInputValidationVIPERInteractor" class="dashAnchor"></a>
+                    <a class="token" href="#/s:P4Memo37PNLoginInputValidationVIPERInteractor">PNLoginInputValidationVIPERInteractor</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>The <code>PNLoginInputValidationVIPERInteractor</code> represents the VIPER INTERACTOR.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight"><code><span class="kd">protocol</span> <span class="kt">PNLoginInputValidationVIPERInteractor</span><span class="p">:</span> <span class="kt">VIPERInteractor</span></code></pre>
 
                         </div>
                       </div>

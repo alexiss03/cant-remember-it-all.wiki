@@ -23,7 +23,7 @@
         <a class="header-link" href="../index.html">
           Memo Docs
         </a>
-         (61% documented)
+         (63% documented)
       </p>
     
       <p class="header-col--secondary">
@@ -177,6 +177,12 @@
             <a class="nav-group-name-link" href="../Other Classes.html">Other Classes</a>
             <ul class="nav-group-tasks">
               <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/PNLoginInputValidationInteractor.html">PNLoginInputValidationInteractor</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/PNLoginInputValidationInteractor.html#/s:VC4Memo32PNLoginInputValidationInteractor14EmailValidator">– EmailValidator</a>
+              </li>
+              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Classes/PNLoginUserInteractor.html">PNLoginUserInteractor</a>
               </li>
               <li class="nav-group-task">
@@ -184,6 +190,14 @@
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Classes/PNNoNetworkPresenter.html">PNNoNetworkPresenter</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-group-name">
+            <a class="nav-group-name-link" href="../Other Global Variables.html">Other Global Variables</a>
+            <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Other Global Variables.html#/s:v4Memo33PNLoginInputValidationErrorDomainSS">PNLoginInputValidationErrorDomain</a>
               </li>
             </ul>
           </li>
@@ -211,7 +225,16 @@
                 <a class="nav-group-task-link" href="../Other Protocols.html#/s:P4Memo23PNCurrentNotesContainer">PNCurrentNotesContainer</a>
               </li>
               <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Other Protocols.html#/s:P4Memo37PNLoginInputValidationVIPERInteractor">PNLoginInputValidationVIPERInteractor</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Other Protocols.html#/s:P4Memo36PNLoginInputValidationVIPERPresenter">PNLoginInputValidationVIPERPresenter</a>
+              </li>
+              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Other Protocols.html#/s:P4Memo25PNLoginUserVIPERPresenter">PNLoginUserVIPERPresenter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Other Protocols.html#/s:P4Memo16PNLoginVIPERView">PNLoginVIPERView</a>
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Other Protocols.html#/s:P4Memo28PNLoginViewVIPEREventHandler">PNLoginViewVIPEREventHandler</a>
@@ -243,6 +266,12 @@
                 <a class="nav-group-task-link" href="../Other Structs.html#/s:V4Memo11PNConstants">PNConstants</a>
               </li>
               <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/PNLoginInputValidationPresenter.html">PNLoginInputValidationPresenter</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/PNLoginUserPresenter.html">PNLoginUserPresenter</a>
+              </li>
+              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Structs/PNMoveNoteInteractor.html">PNMoveNoteInteractor</a>
               </li>
               <li class="nav-group-task">
@@ -265,7 +294,7 @@
             <h1>PNLoginView</h1>
               <div class="declaration">
                 <div class="language">
-                  <pre class="highlight"><code><span class="kd">class</span> <span class="kt">PNLoginView</span><span class="p">:</span> <span class="kt">UIView</span><span class="p">,</span> <span class="kt">PNLoginVIPERView</span><span class="p">,</span> <span class="kt">VIPERView</span></code></pre>
+                  <pre class="highlight"><code><span class="kd">class</span> <span class="kt">PNLoginView</span><span class="p">:</span> <span class="kt">UIView</span><span class="p">,</span> <span class="kt"><a href="../Other Protocols.html#/s:P4Memo16PNLoginVIPERView">PNLoginVIPERView</a></span><span class="p">,</span> <span class="kt">VIPERView</span></code></pre>
 
                 </div>
               </div>
@@ -393,6 +422,98 @@
                           <pre class="highlight"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">prepareForReuse</span><span class="p">()</span></code></pre>
 
                         </div>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:FC4Memo11PNLoginView18setEmailErrorLabelFT12errorMessageGSqSS__T_"></a>
+                    <a name="//apple_ref/swift/Method/setEmailErrorLabel(errorMessage:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:FC4Memo11PNLoginView18setEmailErrorLabelFT12errorMessageGSqSS__T_">setEmailErrorLabel(errorMessage:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Sets the text of the email error label.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight"><code><span class="kd">internal</span> <span class="kd">func</span> <span class="nf">setEmailErrorLabel</span><span class="p">(</span><span class="nv">errorMessage</span><span class="p">:</span> <span class="kt">String</span><span class="p">?)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>errorMessage</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>A string value that is displayed to the view.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:FC4Memo11PNLoginView21setPasswordErrorLabelFT12errorMessageGSqSS__T_"></a>
+                    <a name="//apple_ref/swift/Method/setPasswordErrorLabel(errorMessage:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:FC4Memo11PNLoginView21setPasswordErrorLabelFT12errorMessageGSqSS__T_">setPasswordErrorLabel(errorMessage:)</a>
+                    </code>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Sets the text of the password error label.</p>
+
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight"><code><span class="kd">internal</span> <span class="kd">func</span> <span class="nf">setPasswordErrorLabel</span><span class="p">(</span><span class="nv">errorMessage</span><span class="p">:</span> <span class="kt">String</span><span class="p">?)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>errorMessage</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p>A string value that is displayed to the view.</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
                       </div>
                     </section>
                   </div>

@@ -121,100 +121,72 @@
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginInputValidationInteractor.swift",
-      "line": 12,
-      "symbol": "PNLoginInputValidationErrorDomain",
-      "symbol_kind": "source.lang.swift.decl.var.global",
+      "line": 28,
+      "symbol": "PNLoginInputValidationInteractor.EmailValidator.validEmailFormat(string:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.static",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginInputValidationInteractor.swift",
-      "line": 14,
-      "symbol": "PNLoginInputValidationVIPERInteractor",
-      "symbol_kind": "source.lang.swift.decl.protocol",
-      "warning": "undocumented"
-    },
-    {
-      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginInputValidationInteractor.swift",
-      "line": 16,
-      "symbol": "PNLoginInputValidationInteractor",
-      "symbol_kind": "source.lang.swift.decl.class",
+      "line": 44,
+      "symbol": "PNLoginInputValidationInteractor.init(emailText:passwordText:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginInputValidationPresenter.swift",
-      "line": 12,
-      "symbol": "PNLoginInputValidationVIPERPresenter",
-      "symbol_kind": "source.lang.swift.decl.protocol",
-      "warning": "undocumented"
-    },
-    {
-      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginInputValidationPresenter.swift",
-      "line": 14,
-      "symbol": "PNLoginInputValidationPresenter",
-      "symbol_kind": "source.lang.swift.decl.struct",
-      "warning": "undocumented"
-    },
-    {
-      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginUserPresenter.swift",
-      "line": 19,
-      "symbol": "PNLoginUserPresenter",
-      "symbol_kind": "source.lang.swift.decl.struct",
-      "warning": "undocumented"
-    },
-    {
-      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 11,
-      "symbol": "PNLoginVIPERView",
-      "symbol_kind": "source.lang.swift.decl.protocol",
-      "warning": "undocumented"
-    },
-    {
-      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
       "line": 21,
+      "symbol": "PNLoginInputValidationPresenter.loginView",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 14,
+      "symbol": "PNLoginVIPERView.setEmailErrorLabel(errorMessage:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 15,
+      "symbol": "PNLoginVIPERView.setPasswordErrorLabel(errorMessage:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 23,
       "symbol": "PNLoginView.eventHandler",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 24,
+      "line": 26,
       "symbol": "PNLoginView.emailTextField",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 26,
+      "line": 28,
       "symbol": "PNLoginView.passwordTextField",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 29,
+      "line": 31,
       "symbol": "PNLoginView.emailErrorLabel",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 31,
+      "line": 33,
       "symbol": "PNLoginView.passwordErrorLabel",
       "symbol_kind": "source.lang.swift.decl.var.instance",
-      "warning": "undocumented"
-    },
-    {
-      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 63,
-      "symbol": "PNLoginView.setEmailErrorLabel(errorMessage:)",
-      "symbol_kind": "source.lang.swift.decl.function.method.instance",
-      "warning": "undocumented"
-    },
-    {
-      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 69,
-      "symbol": "PNLoginView.setPasswordErrorLabel(errorMessage:)",
-      "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
@@ -226,42 +198,42 @@
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginViewController.swift",
-      "line": 25,
+      "line": 24,
       "symbol": "PNLoginViewController.eventHandler",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginViewController.swift",
-      "line": 52,
-      "symbol": "PNLoginViewController.assembleInteractors()",
+      "line": 51,
+      "symbol": "PNLoginViewController.assembleEventHandlers()",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginViewController.swift",
-      "line": 94,
+      "line": 93,
       "symbol": "PNLoginViewController.routeAlertController(alert:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginViewEventHandler.swift",
-      "line": 15,
+      "line": 17,
       "symbol": "PNLoginViewVIPEREventHandler.login(emailText:passwordText:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginViewEventHandler.swift",
-      "line": 16,
+      "line": 18,
       "symbol": "PNLoginViewVIPEREventHandler.goToSignUp()",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginViewEventHandler.swift",
-      "line": 19,
+      "line": 21,
       "symbol": "PNLoginViewEventHandler",
       "symbol_kind": "source.lang.swift.decl.class",
       "warning": "undocumented"
