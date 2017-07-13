@@ -22,7 +22,7 @@
         <a class="header-link" href="index.html">
           Memo Docs
         </a>
-         (63% documented)
+         (58% documented)
       </p>
     
       <p class="header-col--secondary">
@@ -128,7 +128,7 @@
                 <a class="nav-group-task-link" href="Classes/PNNotesTableViewInteractor.html">PNNotesTableViewInteractor</a>
               </li>
               <li class="nav-group-task">
-                <a class="nav-group-task-link" href="Structs/PNCreateNoteInteractor.html">PNCreateNoteInteractor</a>
+                <a class="nav-group-task-link" href="Classes/PNCreateNoteInteractor.html">PNCreateNoteInteractor</a>
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Structs/PNDeleteNotebookInteractor.html">PNDeleteNotebookInteractor</a>
@@ -153,9 +153,6 @@
             <a class="nav-group-name-link" href="Operations.html">Operations</a>
             <ul class="nav-group-tasks">
               <li class="nav-group-task">
-                <a class="nav-group-task-link" href="Classes/PNCreateNoteOperation.html">PNCreateNoteOperation</a>
-              </li>
-              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Classes/PNCreateNotebookOperation.html">PNCreateNotebookOperation</a>
               </li>
               <li class="nav-group-task">
@@ -175,6 +172,9 @@
           <li class="nav-group-name">
             <a class="nav-group-name-link" href="Other Classes.html">Other Classes</a>
             <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="Classes/PNCreateNoteInputInteractor.html">PNCreateNoteInputInteractor</a>
+              </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Classes/PNLoginInputInteractor.html">PNLoginInputInteractor</a>
               </li>
@@ -211,9 +211,6 @@
           <li class="nav-group-name">
             <a class="nav-group-name-link" href="Other Protocols.html">Other Protocols</a>
             <ul class="nav-group-tasks">
-              <li class="nav-group-task">
-                <a class="nav-group-task-link" href="Other Protocols.html#/s:P4Memo20ContentViewContainer">ContentViewContainer</a>
-              </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Other Protocols.html#/s:P4Memo4Menu">Menu</a>
               </li>
@@ -274,9 +271,6 @@
                 <a class="nav-group-task-link" href="Structs/PNMoveNoteInteractor.html">PNMoveNoteInteractor</a>
               </li>
               <li class="nav-group-task">
-                <a class="nav-group-task-link" href="Structs/PNNewNoteContentCondition.html">PNNewNoteContentCondition</a>
-              </li>
-              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="Structs/PNOperationQueue.html">PNOperationQueue</a>
               </li>
               <li class="nav-group-task">
@@ -291,10 +285,23 @@
         <section class="section">
           <div class="section-content">
             
-            <h1 id='memo' class='heading'>Memo</h1>
-<h3 id='authors' class='heading'>Authors</h3>
+            <h1 id='a-notes-app' class='heading'>A Notes App</h1>
 
-<p>Mary Alexis Solis</p>
+<p>This is a personal project with the primary purpose to play around different technologies, and pratices on iOS development. The overall architecture of this app is soft-compliant to the <strong>VIPER architecture</strong>, I have modified some part of the common implementation such as instead of using plain classes for the components, I took advantage of the <code>Operations</code> and <code>Observers</code>. One of the goals for this project is to implement its full business logic using <code>Operations</code> while keeping in mind that <strong>Swift is a protocol-oriented language</strong> rather than an object-oriented.</p>
+<h2 id='test-driven-development' class='heading'>Test-Driven Development</h2>
+
+<p>I implemented this app with this mantra on my mind. I used <strong>Quick</strong> as the BDD(<em>Behavior-Driven Development</em>) framework, and <strong>Nimble</strong> for the matcher. </p>
+<h2 id='linting' class='heading'>Linting</h2>
+
+<p>To follow a specific style guide, I used the linter <strong>SwiftLint</strong> while disabling some rules due to personal preference.</p>
+<h2 id='local-database-and-remote-integration' class='heading'>Local Database and Remote Integration</h2>
+
+<p>To speed up the development, I tried <strong>Realm</strong> service instead of the dichotomous traditional CoreData and back-end web service. So far, it has catered all the requirements I needed for the database and remote integration.</p>
+<h2 id='documentation' class='heading'>Documentation</h2>
+
+<p>For the documentation, I used <strong>Jazzy</strong> to provide a easy-build neat interface. Here is the <a href="http://www.maryalexissolis.com/cant-remember-it-all/docs">full documentation</a> for this project.</p>
+
+<p><em>If you have any questions or clarifications, please feel free to contact me or file an issue.</em></p>
 
           </div>
         </section>
@@ -303,7 +310,7 @@
       </article>
     </div>
     <section class="footer">
-      <p>&copy; 2017 <a class="link" href="" target="_blank" rel="external">Mary Alexis Solis</a>. All rights reserved. (Last updated: 2017-07-07)</p>
+      <p>&copy; 2017 <a class="link" href="" target="_blank" rel="external">Mary Alexis Solis</a>. All rights reserved. (Last updated: 2017-07-13)</p>
       <p>Generated by <a class="link" href="https://github.com/realm/jazzy" target="_blank" rel="external">jazzy ♪♫ v0.8.2</a>, a <a class="link" href="http://realm.io" target="_blank" rel="external">Realm</a> project.</p>
     </section>
   </body>

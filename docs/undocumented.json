@@ -8,6 +8,27 @@
       "warning": "undocumented"
     },
     {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Common/Observers/TextViewKeyboardObserver.swift",
+      "line": 11,
+      "symbol": "TextViewKeyboardObserver",
+      "symbol_kind": "source.lang.swift.decl.class",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Common/Protocols/KeyboardSetting.swift",
+      "line": null,
+      "symbol": "KeyboardSetting",
+      "symbol_kind": "source.lang.swift.decl.extension",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Common/Protocols/KeyboardSetting.swift",
+      "line": 11,
+      "symbol": "KeyboardSetting",
+      "symbol_kind": "source.lang.swift.decl.protocol",
+      "warning": "undocumented"
+    },
+    {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Common/VIPER Protocols/VIPEREventHandler.swift",
       "line": 9,
       "symbol": "VIPEREventHandler",
@@ -156,37 +177,93 @@
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 23,
+      "line": 16,
+      "symbol": "PNLoginVIPERView.getEmailText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 17,
+      "symbol": "PNLoginVIPERView.getPasswordText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 18,
+      "symbol": "PNLoginVIPERView.getEmailErrorText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 19,
+      "symbol": "PNLoginVIPERView.getPasswordErrorText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 27,
       "symbol": "PNLoginView.eventHandler",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 26,
+      "line": 30,
       "symbol": "PNLoginView.emailTextField",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 28,
+      "line": 32,
       "symbol": "PNLoginView.passwordTextField",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 31,
+      "line": 35,
       "symbol": "PNLoginView.emailErrorLabel",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
-      "line": 33,
+      "line": 37,
       "symbol": "PNLoginView.passwordErrorLabel",
       "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 91,
+      "symbol": "PNLoginView.getEmailText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 95,
+      "symbol": "PNLoginView.getPasswordText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 99,
+      "symbol": "PNLoginView.getEmailErrorText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginView.swift",
+      "line": 103,
+      "symbol": "PNLoginView.getPasswordErrorText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
@@ -235,7 +312,7 @@
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Account/Login/PNLoginViewEventHandler.swift",
       "line": 21,
       "symbol": "PNLoginViewEventHandler",
-      "symbol_kind": "source.lang.swift.decl.class",
+      "symbol_kind": "source.lang.swift.decl.struct",
       "warning": "undocumented"
     },
     {
@@ -414,24 +491,115 @@
       "warning": "undocumented"
     },
     {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteEventHandler.swift",
+      "line": 12,
+      "symbol": "PNCreateNoteVIPEREventHandler",
+      "symbol_kind": "source.lang.swift.decl.protocol",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteEventHandler.swift",
+      "line": 16,
+      "symbol": "PNCreateNoteEventHandler",
+      "symbol_kind": "source.lang.swift.decl.struct",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteInputInteractor.swift",
+      "line": 20,
+      "symbol": "PNCreateNoteInputInteractor.note",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteInputInteractor.swift",
+      "line": 21,
+      "symbol": "PNCreateNoteInputInteractor.output",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteInteractor.swift",
+      "line": 12,
+      "symbol": "PNCreateNoteErrorDomain",
+      "symbol_kind": "source.lang.swift.decl.var.global",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteInteractor.swift",
+      "line": 14,
+      "symbol": "PNCreateNoteVIPERInteractor",
+      "symbol_kind": "source.lang.swift.decl.protocol",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteInteractor.swift",
+      "line": 26,
+      "symbol": "PNCreateNoteInteractor.input",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteView.swift",
-      "line": 15,
-      "symbol": "ContentViewContainer.contentTextView",
+      "line": 11,
+      "symbol": "PNCreateNoteVIPERView",
+      "symbol_kind": "source.lang.swift.decl.protocol",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteView.swift",
+      "line": 24,
+      "symbol": "PNCreateNoteView.awakeFromNib()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteView.swift",
+      "line": 38,
+      "symbol": "PNCreateNoteView.setContentTextViewAsFirstResponder()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteView.swift",
+      "line": 42,
+      "symbol": "PNCreateNoteView.getContentText()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteViewController.swift",
+      "line": 13,
+      "symbol": "PNCreateNoteRouter",
+      "symbol_kind": "source.lang.swift.decl.protocol",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteViewController.swift",
+      "line": 33,
+      "symbol": "PNCreateNoteViewController.eventHandler",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteViewController.swift",
-      "line": 12,
-      "symbol": "NoteContainer",
-      "symbol_kind": "source.lang.swift.decl.protocol",
+      "line": 51,
+      "symbol": "PNCreateNoteViewController.initEventHandlers()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteViewController.swift",
-      "line": 16,
-      "symbol": "NotebookContainer",
-      "symbol_kind": "source.lang.swift.decl.protocol",
+      "line": 67,
+      "symbol": "PNCreateNoteViewController.customizeView()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Create Note/PNCreateNoteViewController.swift",
+      "line": 94,
+      "symbol": "PNCreateNoteViewController.routeAlertController(alert:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
@@ -507,13 +675,20 @@
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notebook.swift",
       "line": 18,
-      "symbol": "Notebook.notebookId",
+      "symbol": "Notebook.dateUpdated",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notebook.swift",
       "line": 19,
+      "symbol": "Notebook.notebookId",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notebook.swift",
+      "line": 20,
       "symbol": "Notebook.notes",
       "symbol_kind": "source.lang.swift.decl.var.instance",
       "warning": "undocumented"
@@ -548,14 +723,14 @@
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notebooks/View Notebooks List/PNNotebooksListViewController.swift",
-      "line": 53,
+      "line": 54,
       "symbol": "PNNotebooksListViewController.viewDidAppear(_:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notebooks/View Notebooks List/PNNotebooksListViewController.swift",
-      "line": 58,
+      "line": 60,
       "symbol": "PNNotebooksListViewController.viewWillAppear(_:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
@@ -618,7 +793,7 @@
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notebooks/View Notebooks List/PNNotebooksListViewController.swift",
-      "line": 175,
+      "line": 177,
       "symbol": "PNNotebooksListViewController.tableView(_:didSelectRowAt:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
@@ -656,6 +831,13 @@
       "line": 27,
       "symbol": "PNNotesFeedView.notesListCollectionView",
       "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedView.swift",
+      "line": 36,
+      "symbol": "PNNotesFeedView.setContent()",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
@@ -744,63 +926,77 @@
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 111,
+      "line": 112,
       "symbol": "PNNotesFeedViewController.viewWillAppear(_:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 115,
+      "line": 116,
       "symbol": "PNNotesFeedViewController.viewDidAppear(_:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 121,
+      "line": 122,
       "symbol": "PNNotesFeedViewController.viewWillDisappear(_:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 159,
+      "line": 160,
       "symbol": "PNNotesFeedViewController.prepare(for:sender:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 173,
+      "line": 174,
       "symbol": "PNNotesFeedViewController.openMoveNoteToANotebook(note:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 194,
+      "line": 195,
       "symbol": "PNNotesFeedViewController.searchBar(_:textDidChange:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 200,
+      "line": 201,
       "symbol": "PNNotesFeedViewController.searchBarTextDidBeginEditing(_:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 206,
+      "line": 208,
+      "symbol": "PNNotesFeedViewController.searchBarTextDidEndEditing(_:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
+      "line": 214,
       "symbol": "PNNotesFeedViewController.searchBarSearchButtonClicked(_:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"
     },
     {
       "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
-      "line": 212,
+      "line": 218,
+      "symbol": "PNNotesFeedViewController.searchBarCancelButtonClicked(_:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/hanet/Documents/Installers/pocket-note/Pocket Note/Modules/Notes Feed/PNNotesFeedViewController.swift",
+      "line": 224,
       "symbol": "PNNotesFeedViewController.prepareForPopoverPresentation(_:)",
       "symbol_kind": "source.lang.swift.decl.function.method.instance",
       "warning": "undocumented"

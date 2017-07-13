@@ -23,7 +23,7 @@
         <a class="header-link" href="../index.html">
           Memo Docs
         </a>
-         (63% documented)
+         (58% documented)
       </p>
     
       <p class="header-col--secondary">
@@ -129,7 +129,7 @@
                 <a class="nav-group-task-link" href="../Classes/PNNotesTableViewInteractor.html">PNNotesTableViewInteractor</a>
               </li>
               <li class="nav-group-task">
-                <a class="nav-group-task-link" href="../Structs/PNCreateNoteInteractor.html">PNCreateNoteInteractor</a>
+                <a class="nav-group-task-link" href="../Classes/PNCreateNoteInteractor.html">PNCreateNoteInteractor</a>
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Structs/PNDeleteNotebookInteractor.html">PNDeleteNotebookInteractor</a>
@@ -154,9 +154,6 @@
             <a class="nav-group-name-link" href="../Operations.html">Operations</a>
             <ul class="nav-group-tasks">
               <li class="nav-group-task">
-                <a class="nav-group-task-link" href="../Classes/PNCreateNoteOperation.html">PNCreateNoteOperation</a>
-              </li>
-              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Classes/PNCreateNotebookOperation.html">PNCreateNotebookOperation</a>
               </li>
               <li class="nav-group-task">
@@ -176,6 +173,9 @@
           <li class="nav-group-name">
             <a class="nav-group-name-link" href="../Other Classes.html">Other Classes</a>
             <ul class="nav-group-tasks">
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Classes/PNCreateNoteInputInteractor.html">PNCreateNoteInputInteractor</a>
+              </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Classes/PNLoginInputInteractor.html">PNLoginInputInteractor</a>
               </li>
@@ -212,9 +212,6 @@
           <li class="nav-group-name">
             <a class="nav-group-name-link" href="../Other Protocols.html">Other Protocols</a>
             <ul class="nav-group-tasks">
-              <li class="nav-group-task">
-                <a class="nav-group-task-link" href="../Other Protocols.html#/s:P4Memo20ContentViewContainer">ContentViewContainer</a>
-              </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Other Protocols.html#/s:P4Memo4Menu">Menu</a>
               </li>
@@ -275,9 +272,6 @@
                 <a class="nav-group-task-link" href="../Structs/PNMoveNoteInteractor.html">PNMoveNoteInteractor</a>
               </li>
               <li class="nav-group-task">
-                <a class="nav-group-task-link" href="../Structs/PNNewNoteContentCondition.html">PNNewNoteContentCondition</a>
-              </li>
-              <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Structs/PNOperationQueue.html">PNOperationQueue</a>
               </li>
               <li class="nav-group-task">
@@ -294,7 +288,7 @@
             <h1>PNCreateNoteView</h1>
               <div class="declaration">
                 <div class="language">
-                  <pre class="highlight"><code><span class="kd">class</span> <span class="kt">PNCreateNoteView</span><span class="p">:</span> <span class="kt">UIView</span><span class="p">,</span> <span class="kt"><a href="../Other Protocols.html#/s:P4Memo20ContentViewContainer">ContentViewContainer</a></span></code></pre>
+                  <pre class="highlight"><code><span class="kd">class</span> <span class="kt">PNCreateNoteView</span><span class="p">:</span> <span class="kt">UIView</span><span class="p">,</span> <span class="kt">PNCreateNoteVIPERView</span><span class="p">,</span> <span class="kt">KeyboardSetting</span></code></pre>
 
                 </div>
               </div>
@@ -310,9 +304,9 @@
                 <li class="item">
                   <div>
                     <code>
-                    <a name="/s:vC4Memo16PNCreateNoteView15contentTextViewXwGSQCSo10UITextView_"></a>
+                    <a name="/s:vC4Memo16PNCreateNoteViewP33_C62CE5100EAA2C09A2863DB66D7DB72515contentTextViewXwGSQCSo10UITextView_"></a>
                     <a name="//apple_ref/swift/Property/contentTextView" class="dashAnchor"></a>
-                    <a class="token" href="#/s:vC4Memo16PNCreateNoteView15contentTextViewXwGSQCSo10UITextView_">contentTextView</a>
+                    <a class="token" href="#/s:vC4Memo16PNCreateNoteViewP33_C62CE5100EAA2C09A2863DB66D7DB72515contentTextViewXwGSQCSo10UITextView_">contentTextView</a>
                     </code>
                   </div>
                   <div class="height-container">
@@ -327,7 +321,7 @@
                         <h4>Declaration</h4>
                         <div class="language">
                           <p class="aside-title">Swift</p>
-                          <pre class="highlight"><code><span class="kd">@IBOutlet</span> <span class="k">weak</span> <span class="k">var</span> <span class="nv">contentTextView</span><span class="p">:</span> <span class="kt">UITextView</span><span class="o">!</span></code></pre>
+                          <pre class="highlight"><code><span class="kd">@IBOutlet</span> <span class="kd">private</span> <span class="k">weak</span> <span class="k">var</span> <span class="nv">contentTextView</span><span class="p">:</span> <span class="kt">UITextView</span><span class="o">!</span></code></pre>
 
                         </div>
                       </div>
@@ -337,9 +331,9 @@
                 <li class="item">
                   <div>
                     <code>
-                    <a name="/s:FC4Memo16PNCreateNoteView10setContentFT4noteGSqCS_4Note__T_"></a>
-                    <a name="//apple_ref/swift/Method/setContent(note:)" class="dashAnchor"></a>
-                    <a class="token" href="#/s:FC4Memo16PNCreateNoteView10setContentFT4noteGSqCS_4Note__T_">setContent(note:)</a>
+                    <a name="/s:FC4Memo16PNCreateNoteView18setContentTextViewFT7contentSS_T_"></a>
+                    <a name="//apple_ref/swift/Method/setContentTextView(content:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:FC4Memo16PNCreateNoteView18setContentTextViewFT7contentSS_T_">setContentTextView(content:)</a>
                     </code>
                   </div>
                   <div class="height-container">
@@ -347,14 +341,14 @@
                     <section class="section">
                       <div class="pointer"></div>
                       <div class="abstract">
-                        <p>Sets the content of the view according to a note.</p>
+                        <p>Sets the content of the content text view.</p>
 
                       </div>
                       <div class="declaration">
                         <h4>Declaration</h4>
                         <div class="language">
                           <p class="aside-title">Swift</p>
-                          <pre class="highlight"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">setContent</span><span class="p">(</span><span class="nv">note</span><span class="p">:</span> <span class="kt"><a href="../Classes/Note.html">Note</a></span><span class="p">?)</span></code></pre>
+                          <pre class="highlight"><code><span class="kd">public</span> <span class="kd">func</span> <span class="nf">setContentTextView</span><span class="p">(</span><span class="nv">content</span><span class="p">:</span> <span class="kt">String</span><span class="p">)</span></code></pre>
 
                         </div>
                       </div>
@@ -365,12 +359,12 @@
                             <tr>
                               <td>
                                 <code>
-                                <em>note</em>
+                                <em>content</em>
                                 </code>
                               </td>
                               <td>
                                 <div>
-                                  <p>A note that contains the details to be displayed to the user in this view.</p>
+                                  <p>A string value that is the content of a note to be displayed.</p>
                                 </div>
                               </td>
                             </tr>
@@ -388,7 +382,7 @@
       </article>
     </div>
     <section class="footer">
-      <p>&copy; 2017 <a class="link" href="" target="_blank" rel="external">Mary Alexis Solis</a>. All rights reserved. (Last updated: 2017-07-07)</p>
+      <p>&copy; 2017 <a class="link" href="" target="_blank" rel="external">Mary Alexis Solis</a>. All rights reserved. (Last updated: 2017-07-13)</p>
       <p>Generated by <a class="link" href="https://github.com/realm/jazzy" target="_blank" rel="external">jazzy ♪♫ v0.8.2</a>, a <a class="link" href="http://realm.io" target="_blank" rel="external">Realm</a> project.</p>
     </section>
   </body>
